@@ -1,0 +1,161 @@
+.encabezado{
+    display: flex;
+    align-items: center;
+    background-color: bisque;
+}
+
+.imagen-encabezado {
+    width: 10%;
+    min-width: 70px;
+}
+
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+}
+.menu-navegacion{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.menu-navegacion a {
+    text-decoration: none;
+    font-size: 1.5rem;
+}
+
+.menu-navegacion a.activo{
+    color: darkorange;
+    border-bottom: 3px solid darkorange;
+    padding-bottom: 5px;
+}
+
+
+
+/*estilizando para el main*/
+
+.principal{
+    max-width: 900px;          
+    margin: 2rem auto;         
+    padding: 1.5rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); 
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+h2 {
+    font-family: "Roboto", sans-serif;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+ main p{
+    font-size: 1.1rem;
+    line-height: 1.6;
+ }
+
+ main video{
+    width: 100%;
+    max-height: 500px;
+    border-radius: 8px;
+    object-fit: cover;
+ }
+
+ /*estilos generales del footer*/
+ footer{
+    background-color: #333; 
+    color: #ffffff;
+    padding: 2rem 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 1rem;
+}
+
+/*navegacion del footer*/
+
+footer nav{
+display: flex;
+justify-content: center;
+gap: 1rem;
+}
+footer nav a{
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+}
+footer nav a.activo {
+    color: #f39c12;
+    border-bottom: 2px solid #f39c12;
+}
+
+/*imagen de propaganda*/
+
+footer .propaganda {
+    display: flex;
+    justify-content: center;
+}
+
+footer .propaganda-img{
+    width: 150px;
+}
+ /*pie de pagina (copyright)*/
+ footer p{
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    border-top: 1px solid #555;
+    padding-top: 1rem;
+ }
+
+ /*MORTANDAD*/
+ 
+.imagen-estadistica {
+    margin-top: 1rem;
+    width: 50%;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+
+.noticia {
+    display: flex;
+    gap: 1.5rem;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    padding: 1rem;
+    align-items: flex-start;
+}
+
+.img-noticia {
+    width: 230px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.contenido-noticia h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+.contenido-noticia p {
+    font-size: 1.05rem;
+    margin-bottom: 0.8rem;
+}
+
+.btn-leer {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+    background: darkorange;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.btn-leer:hover {
+    background: rgb(255, 140, 0);
+}
